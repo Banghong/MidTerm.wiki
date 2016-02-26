@@ -1,6 +1,6 @@
 Welcome to the Midterm wiki!
 
-                                            **Heart Rate Monitor**
+                                   **Heart Rate Monitor**
 
 In the midterm project, i want to make a live graph of my heart electrocardiogram, "ECG", produced with the AD8232 and Arduino Processing. And i will use three conductor sensor cable with electrode pad leads to test my Heart Rate.
 
