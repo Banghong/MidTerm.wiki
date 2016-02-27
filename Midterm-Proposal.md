@@ -1,4 +1,4 @@
-Welcome to the Midterm wiki!
+![](https://cdn.sparkfun.com/assets/learn_tutorials/2/5/0/HeartRateBoardFront.jpg)Welcome to the Midterm wiki!
 
                                    **Heart Rate Monitor**
 
