@@ -2,7 +2,7 @@ Welcome to the Midterm wiki!
 
                                    **Heart Rate Monitor**
 
-In the midterm project, i want to make a live graph of my heart electrocardiogram, "ECG", produced with the AD8232(picture 1) and Arduino Processing. And i will use three conductor sensor cable with electrode pad leads to test my Heart Rate.
+In the midterm project, i want to make a live graph of my heart electrocardiogram, "ECG", produced with the AD8232(Picture 1) and Arduino Processing. And i will use three conductor sensor cable with electrode pad(Picture 2) leads to test my Heart Rate.
 
 The AD8232 is a neat little chip used to measure the electrical activity of the heart. This electrical activity can be charted as an ECG or Electrocardiogram. Electrocardiography is used to help diagnose various heart conditions. The datasheet can be found here.
 
@@ -13,5 +13,6 @@ The AD8232 Heart Rate Monitor breaks out nine connections from the IC that you c
                             (Picture 1_AD8232 Chip)
 ![](https://cdn.sparkfun.com/assets/learn_tutorials/2/5/0/HeartRateBoardFront.jpg)
 
-
+                            (Picture 2_Electrode Pads)
+![](https://cdn.sparkfun.com//assets/parts/9/9/0/5/12970-00.jpg)
 
