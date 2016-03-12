@@ -34,7 +34,9 @@ Here is the real time heart rate display by using Processing Sketch:
 
 ![](https://liangb2.files.wordpress.com/2016/03/qqe59bbee7898720160311232317.png?w=611)
 
+DEMO VIDEO:
 
+https://www.youtube.com/watch?v=UHdx1gOEXuY
 
 References/Citations:
 
