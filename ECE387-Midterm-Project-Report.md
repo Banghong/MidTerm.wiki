@@ -34,6 +34,15 @@ Here is the real time heart rate display by using Processing Sketch:
 
 ![](https://liangb2.files.wordpress.com/2016/03/qqe59bbee7898720160311232317.png?w=611)
 
+Cost:
+
+- Arduino UNO R3 - $20.88(Amazon Prime)
+- AD8232 Single Lead Board - $19.95(SparkFun)
+- Sensor Cable-Electrode Pads - $4.95
+- Biomedical Sensor Pad(10 pack) - $7.95
+
+Total = $53.73
+
 DEMO VIDEO:
 
 https://www.youtube.com/watch?v=UHdx1gOEXuY
