@@ -8,6 +8,7 @@ In this project, we’ll connect the AD8232 Breakout to an Arduino microcontroll
 The AD 8232 is a little chip, distributed by SparkFun Electronics used to measure electric activity of the heart. The electric activity can be charted as an Electrocardiogram(ECG). Electric signals of the heart are measured with 3 sensor pads.
 
 Here is some features about AD 8232:
+
 ![](https://cdn.sparkfun.com//assets/parts/9/3/4/4/12650-02.jpg)
 
  -Operating Voltage - 3.3V  
