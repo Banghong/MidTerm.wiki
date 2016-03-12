@@ -1,1 +1,1 @@
-                                   **ECE387 Midterm Project_Heart Rate Monitor**
+                               **ECE387 Midterm Project_Heart Rate Monitor**
