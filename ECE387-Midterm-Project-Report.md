@@ -1,4 +1,4 @@
-![](https://liangb2.files.wordpress.com/2016/03/img_61201.jpg?w=680)Welcome to the ECE387 Midterm wiki!         
+Welcome to the ECE387 Midterm wiki!         
 
        
                                 **ECE387 Midterm Project_Heart Rate Monitor**
@@ -33,6 +33,10 @@ RA=Right Arm(Black cable), LA=Left Arm(Blue cable), RL=Right Leg(Red cable)
 Here is the real time heart rate display by using Processing Sketch:
 
 ![](https://liangb2.files.wordpress.com/2016/03/qqe59bbee7898720160311232317.png?w=611)
+
+Circuit Diagram:
+
+![](https://liangb2.files.wordpress.com/2016/03/img_61201.jpg?w=680)
 
 Cost:
 
