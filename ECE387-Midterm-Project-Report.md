@@ -25,7 +25,8 @@ Here is some features about AD 8232:
 
 The AD8232 Heart Rate Monitor breaks out nine connections from the IC. It provides essential pins for operating this monitor with Arduino. GND, 3.3V power supply, analog output, Lo-, Lo+, SDN. And RA, LA and RL are used to connect with the sensor cable. And for each measurement, Bio-medical Sensor Pads are need to snap on the leads at begin. Because the closer to the heart the pads, the better the measurement. 
 
-The Sensor Cables are already color coded to help identify proper placement, here is the sensor cables figure:
+The Sensor Cables are already color coded to help identify proper placement, here is the sensor cables figure and the place sensor cables need to stickto:
 
 ![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/2/5/0/body.png)![](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7wupuhTiEgXcRH8rke602aTaJrwSCQIqZRBcbINhEVUhFRIX_)
+RA=Right Arm, LA=Left Arm, RL=Right Leg
 
