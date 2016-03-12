@@ -23,7 +23,7 @@ Here is some features about AD 8232:
 
  -3.5mm Jack for Biomedical Pad Connection
 
-The AD8232 Heart Rate Monitor breaks out nine connections from the IC. AD8232 provide essential pins for operating this monitor with Arduino. GND, 3.3V power supply, analog output, Lo-, Lo+, SDN, RA, LA and RL.
+The AD8232 Heart Rate Monitor breaks out nine connections from the IC. It provides essential pins for operating this monitor with Arduino. GND, 3.3V power supply, analog output, Lo-, Lo+, SDN, RA, LA and RL.
 
 
 
