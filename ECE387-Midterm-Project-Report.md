@@ -1,7 +1,11 @@
 Welcome to the ECE387 Midterm wiki!         
 
        
-                                  **ECE387 Midterm Project_Heart Rate Monitor**
+                                **ECE387 Midterm Project_Heart Rate Monitor**
 
-In this project, we’ll connect the AD8232 Breakout to an Arduino microcontroller. We will build a simple cardiac monitor that will allow you to measure the electrical activity of the heart in real time
+In this project, we’ll connect the AD8232 Breakout to an Arduino microcontroller. We will build a simple cardiac monitor that will allow you to measure the electrical activity of the heart in real time.
 
+The AD 8232 is a little chip, distributed by SparkFun Electronics used to measure electric activity of the heart. The electric activity can be charted as an Electrocardiogram(ECG). Electric signals of the heart are measured with 3 sensor pads.
+
+Here is some features about AD 8232:
+![](https://cdn.sparkfun.com//assets/parts/9/3/4/4/12650-02.jpg)
