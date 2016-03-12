@@ -9,3 +9,9 @@ The AD 8232 is a little chip, distributed by SparkFun Electronics used to measur
 
 Here is some features about AD 8232:
 ![](https://cdn.sparkfun.com//assets/parts/9/3/4/4/12650-02.jpg)
+ -Operating Voltage - 3.3V
+ -Analog Output
+ -Leads-Off Detection
+ -Shutdown Pin(not used)
+ -LED Indicator
+ -3.5mm Jack for Biomedical Pad Connection
