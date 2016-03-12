@@ -40,7 +40,7 @@ References/Citations:
 
 "AD8232 Heart Rate Monitor Hookup Guide." Learn at
 SparkFun Electronics. N.p., n.d. Web. 15 Feb. 2016.
-<https://learn.sparkfun.co
+<https://learn.sparkfun.com/tutorials/ad8232-heart-rate-monitor-hookup-guide?_ga=1.7566770.1617584708.1456118187>
 
 [Image]       Available   at: https://www.sparkfun.com/pro
 ducts/12650/ [Accessed 6 March, 2016]
