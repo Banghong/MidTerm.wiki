@@ -30,3 +30,7 @@ The Sensor Cables are already color coded to help identify proper placement, her
 ![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/2/5/0/body.png)![](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7wupuhTiEgXcRH8rke602aTaJrwSCQIqZRBcbINhEVUhFRIX_)
 RA=Right Arm(Black cable), LA=Left Arm(Blue cable), RL=Right Leg(Red cable)
 
+Here is the real time heart rate display by using Processing Sketch:
+
+
+
