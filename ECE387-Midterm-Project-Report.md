@@ -34,3 +34,19 @@ Here is the real time heart rate display by using Processing Sketch:
 
 ![](https://liangb2.files.wordpress.com/2016/03/qqe59bbee7898720160311232317.png?w=611)
 
+
+
+References/Citaions:
+
+"AD8232 Heart Rate Monitor Hookup Guide." Learn at
+SparkFun Electronics. N.p., n.d. Web. 15 Feb. 2016.
+<https://learn.sparkfun.co
+
+[Image]       Available   at: https://www.sparkfun.com/pro
+ducts/12650/ [Accessed 6 March, 2016]
+
+http://www.analog.com/cn/products/application-specific/medical/ecg/ad8232.html#product-evaluationkit
+
+
+
+
