@@ -42,8 +42,8 @@ References/Citations:
 SparkFun Electronics. N.p., n.d. Web. 15 Feb. 2016.
 <https://learn.sparkfun.com/tutorials/ad8232-heart-rate-monitor-hookup-guide?_ga=1.7566770.1617584708.1456118187>
 
-[Image]       Available   at: https://www.sparkfun.com/pro
-ducts/12650/ [Accessed 6 March, 2016]
+[Image]       Available   at: 
+https://www.sparkfun.com/products/12650/ [Accessed 6 March, 2016]
 
 http://www.analog.com/cn/products/application-specific/medical/ecg/ad8232.html#product-evaluationkit
 
