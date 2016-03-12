@@ -27,6 +27,7 @@ The AD8232 Heart Rate Monitor breaks out nine connections from the IC. It provid
 
 The Sensor Cables are already color coded to help identify proper placement, here is the sensor cables figure:
 
-![](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7wupuhTiEgXcRH8rke602aTaJrwSCQIqZRBcbINhEVUhFRIX_)
+![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/2/5/0/body.png)
 
+![](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7wupuhTiEgXcRH8rke602aTaJrwSCQIqZRBcbINhEVUhFRIX_)
 
